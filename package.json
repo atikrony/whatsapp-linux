@@ -1,0 +1,29 @@
+{
+  "name": "whatsapp-lite",
+  "version": "1.0.0",
+  "description": "WhatsApp Web desktop wrapper",
+  "author": "Your Name",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --linux deb"
+  },
+  "build": {
+    "appId": "com.yourname.whatsapplite",
+    "productName": "WhatsApp Lite",
+    "directories": {
+      "output": "dist"
+    },
+    "linux": {
+      "target": [
+        "deb"
+      ],
+      "category": "Network",
+      "icon": "build/icon"
+    }
+  },
+  "devDependencies": {
+    "electron": "^30.0.0",
+    "electron-builder": "^26.0.12"
+  }
+}
